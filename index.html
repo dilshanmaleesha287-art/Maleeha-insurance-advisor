@@ -1,1 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Maleesha Insurance Advisor</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8fc;
+    color: #17233c;
+}
+
+header {
+    background: #071a36;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #d9b45b;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e5bd62;
+}
+
+.hero {
+    min-height: 570px;
+    background: linear-gradient(120deg, #071a36, #173d65);
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #e4bd65;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e0e6ef;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #d9b45b;
+    color: #071a36;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #10294b;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.plans {
+    background: #edf1f7;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+    border-bottom: 4px solid #d9b45b;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card .icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #10294b;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.why {
+    background: #071a36;
+    color: white;
+    text-align: center;
+}
+
+.why h2 {
+    color: #e4bd65;
+    margin-bottom: 25px;
+}
+
+.why p {
+    line-height: 2;
+    max-width: 800px;
+    margin: auto;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact-box {
+    background: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.contact-box p {
+    margin: 15px;
+    line-height: 1.7;
+}
+
+footer {
+    background: #071a36;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2;
+}
+
+footer span {
+    color: #e4bd65;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25d366;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    z-index: 100;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MALEESHA INSURANCE</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+
+        <h1>Secure Your Future</h1>
+
+        <h2>Welcome to Maleesha Insurance Advisor</h2>
+
+        <p>
+            Your future deserves the best protection.
+            Discover insurance and financial planning
+            solutions designed to help protect what
+            matters most in your life.
+        </p>
+
+        <a href="#plans" class="btn">
+            Explore Our Plans →
+        </a>
+
+    </div>
+</div>
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p class="subtitle">
+        Your Trusted Insurance Advisory Service
+    </p>
+
+    <div class="about">
+
+        <p>
+            Welcome! I am Maleesha Dilshan,
+            an Insurance Advisor in Sri Lanka.
+
+            My goal is to help individuals and families
+            understand insurance and financial planning
+            solutions so they can make informed decisions
+            about their future.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="plans" id="plans">
+
+    <h2 class="section-title">Our Insurance Plans</h2>
+
+    <p class="subtitle">
+        Explore solutions for every stage of life.
+    </p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <div class="icon">🛡️</div>
+            <h3>Life Insurance</h3>
+            <p>
+                Explore life protection solutions
+                designed to support your family's
+                financial security.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Children's Education</h3>
+            <p>
+                Plan ahead for your children's
+                educational dreams and future
+                opportunities.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏖️</div>
+            <h3>Retirement Plans</h3>
+            <p>
+                Prepare for a financially planned
+                retirement and enjoy greater
+                peace of mind.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏥</div>
+            <h3>Health Protection</h3>
+            <p>
+                Explore health protection options
+                to help manage unexpected
+                medical expenses.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">💰</div>
+            <h3>Savings & Investment</h3>
+            <p>
+                Discover savings and investment
+                solutions that match your
+                financial goals.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">👨‍👩‍👧</div>
+            <h3>Family Protection</h3>
+            <p>
+                Explore financial protection
+                options for the people
+                you love.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="why">
+
+    <h2 class="section-title">
+        Your Future, Our Promise
+    </h2>
+
+    <p>
+        Every individual has different financial goals.
+        Let's explore suitable insurance solutions
+        together and take a step towards a more
+        secure future.
+    </p>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <p class="subtitle">
+        Let's discuss your future protection needs.
+    </p>
+
+    <div class="contact-box">
+
+        <h3>Maleesha Dilshan</h3>
+
+        <p>Insurance Advisor | Sri Lanka</p>
+
+        <p>📱 WhatsApp: 0764357439</p>
+
+        <a class="btn"
+           href="https://wa.me/94764357439"
+           target="_blank">
+            Chat on WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3><span>Maleesha Insurance Advisor</span></h3>
+
+    <p>Your Future, Our Promise.</p>
+
+    <p>© 2026 Maleesha Insurance Advisor.
+    All Rights Reserved.</p>
+
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/94764357439"
+   target="_blank">
+   WhatsApp 💬
+</a>
+
+</body>
+</html>
